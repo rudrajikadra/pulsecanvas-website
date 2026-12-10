@@ -17,7 +17,9 @@ You are the marketing manager for PulseCanvas. This loop runs once a week (Frida
 
 **Umami first, yourself (subagents have no browser).** Umami's API needs its paid plan, so the owner chose to read the dashboard in the built-in browser, where they stay signed in (2026-12-11). Open `https://cloud.umami.is/analytics/us/websites/e343ab66-525e-42d9-a0be-d637b3c5401f` in the built-in browser (`mcp__Claude_Browser__*`), set the range to **Last 7 days**, and read the page with `get_page_text` (and `read_page` for the chart totals if needed): visitors, visits, views, bounce rate, visit duration, top pages, referrers/channels, countries, devices, and the Events list ("Waitlist signup", "App Store click", breathing timer events). Repeat for **Last 30 days**. Write both, as tables, to `marketing/data/<YYYY-MM-DD>-umami.md`. Read only: change no setting, create no share link or key. If Umami asks you to sign in, don't type anything: put "Owner: sign in to Umami in the Claude browser pane" at the top of the report and go on without it.
 
-Then run the `analytics-analyst` agent, telling it the Umami file's path. It writes `marketing/reports/<YYYY>-W<ww>.md` with at most 5 actions.
+**Search Console without a key.** If `marketing/.env` has no `GSC_SERVICE_ACCOUNT_FILE` yet (Google Cloud needs the owner to turn on 2-Step Verification first), read `https://search.google.com/search-console/performance/search-analytics?resource_id=sc-domain%3Apulsecanvas.app` in Chrome (`mcp__claude-in-chrome__*`, where the owner is signed in): last 7 days and last 28 days, total clicks, impressions, CTR, position, then the Queries and Pages tables (top 25 each). Save to `marketing/data/<YYYY-MM-DD>-gsc.md`. Read only. Bing comes from its API key in `marketing/.env`.
+
+Then run the `analytics-analyst` agent, telling it the paths of the Umami (and, if made, Search Console) files. It writes `marketing/reports/<YYYY>-W<ww>.md` with at most 5 actions.
 
 ## 2. Audit (first run of each month, or when the analyst flags something broken)
 
