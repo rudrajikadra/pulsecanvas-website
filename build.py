@@ -305,10 +305,22 @@ def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
 
 
+HIDDEN_POSTS = set()   # slugs of posts not live in this build (future-dated, draft or unreviewed)
+
+
+def unlink_hidden(text):
+    """A link to a post that isn't live yet becomes plain text, so pages can link ahead to a
+    scheduled post and the daily rebuild turns the link on the day it publishes."""
+    if not HIDDEN_POSTS or not text.lstrip().startswith("<"):
+        return text
+    return re.sub(r'<a href="/blog/([a-z0-9-]+)/(?:#[^"]*)?"[^>]*>(.*?)</a>',
+                  lambda m: m.group(2) if m.group(1) in HIDDEN_POSTS else m.group(0), text, flags=re.S)
+
+
 def write(rel, text):
     out = DIST / rel
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(text)
+    out.write_text(unlink_hidden(text) if rel.endswith(".html") else text)
 
 
 # ---------------------------------------------------------------- build
@@ -328,6 +340,8 @@ def build(today, preview):
     live = [p for p in posts if preview or (p["status"] != "draft" and p.get("reviewed")
                                             and p["date_obj"] <= today)]
     live.sort(key=lambda p: p["date_obj"], reverse=True)
+    HIDDEN_POSTS.clear()
+    HIDDEN_POSTS.update(p["slug"] for p in posts if p not in live)
     maker = SITE["owner"].get("maker_name")
     org = {"@type": "Organization", "name": "PulseCanvas", "url": B + "/",
            "logo": B + "/img/app-icon-512.png",
