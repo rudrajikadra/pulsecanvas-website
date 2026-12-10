@@ -4,9 +4,10 @@ description: How box breathing, 4-7-8, cyclic sighing, resonance breathing and a
 seo_title: Box breathing vs 4-7-8 vs cyclic sighing
 date: 2026-12-16
 status: scheduled
+reviewed: 2026-12-10
 pillar: breathing
 hero: /img/shots/05-breathe.jpg
-hero_alt: PulseCanvas Breathe on iPhone: a breathing shape that grows and shrinks, with the pattern and length chosen below
+hero_alt: PulseCanvas Breathe on iPhone mid-session: a round breathing shape with "4 seconds in, 6 seconds out" below it, and the same session on Apple Watch beside it
 tags: box breathing, 4-7-8 breathing, cyclic sighing, physiological sigh, resonance breathing, breathing exercises for stress
 sources: Balban et al. (2023), Brief structured respiration practices enhance mood and reduce physiological arousal, Cell Reports Medicine | https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947/
   Stanford Medicine: Cyclic sighing can help breathe away anxiety | https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html
@@ -22,7 +23,7 @@ sources: Balban et al. (2023), Brief structured respiration practices enhance mo
 
 Your heart rate rises a little as you breathe in and falls a little as you breathe out. That rhythm is one reason the gaps between heartbeats vary, and it's part of what your Watch measures as heart rate variability (HRV). When you breathe slowly, around five to seven breaths a minute, those swings get larger and more regular.
 
-A 2018 systematic review of slow-breathing studies found it was associated with greater heart rate variability and with people reporting more relaxation and less anxiety. The studies were small and varied a lot, so the authors called for more research, but the direction was consistent.
+A 2018 systematic review of slow-breathing studies found it was associated with greater heart rate variability and with people reporting more relaxation and less anxiety. The 15 studies were small, none was a randomised trial, and their methods varied too much to combine, so the authors called for more research, though they did see common trends.
 
 The other lever is the out-breath. Lengthening it relative to the in-breath gives the "heart rate falls" part of each breath more time, which is why so many calming techniques stretch the exhale.
 
@@ -41,7 +42,7 @@ The other lever is the out-breath. Lengthening it relative to the in-breath give
 
 Breathe in through your nose, then take a second, shorter sip of air on top to fill your lungs completely, then breathe out slowly through your mouth for as long as is comfortable. Repeat.
 
-This is the pattern with the most interesting recent research. In a Stanford study published in 2023, about 110 volunteers were asked to do five minutes of breathwork or mindfulness meditation a day for a month. All the groups improved, but the breathing groups improved more in mood than the meditation group, and cyclic sighing gave the largest daily gain in positive mood. Cyclic sighing also slowed people's resting breathing rate.
+This is the pattern with the most interesting recent research. In a Stanford study published in 2023, about 110 volunteers were asked to do five minutes of breathwork or mindfulness meditation a day for a month. All the groups felt better. The breathing groups gained more in positive mood than the meditation group, and cyclic sighing was the only pattern that did clearly better than meditation, with a benefit that grew over the month. Cyclic sighing also slowed people's resting breathing rate more than meditation did.
 
 It's a promising result, not a settled one: the study was run remotely with healthy volunteers, and it compared practices with each other rather than with doing nothing.
 
@@ -55,7 +56,7 @@ Five seconds in and five seconds out works out at six breaths a minute. Research
 
 ### Box breathing
 
-Breathe in for four, hold for four, breathe out for four, hold for four: four equal sides of a box. The holds slow the whole cycle to about four breaths a minute. In the same Stanford study, box breathing also improved mood over the month, though less than cyclic sighing. Its strength is simplicity: the count gives your mind something to hold on to.
+Breathe in for four, hold for four, breathe out for four, hold for four: four equal sides of a box. The holds slow the whole cycle to about four breaths a minute. In the same Stanford study, people doing box breathing also felt more positive after each session, but only cyclic sighing did clearly better than meditation, and the groups were too small to compare the breathing patterns with each other. Its strength is simplicity: the count gives your mind something to hold on to.
 
 ### Cool down
 
@@ -67,14 +68,14 @@ Breathe in for four, hold for seven, breathe out slowly for eight. It's the slow
 
 ## How to practise
 
-- **Five minutes a day** is what the Stanford study used, but even one minute at a stressful moment is worth doing.
+- **Five minutes a day** is what the Stanford study used. It didn't test shorter sessions, but a minute of slow breathing at a stressful moment is an easy place to start.
 - **Sit or lie comfortably** and breathe through your nose for the in-breaths if you can.
 - **Don't force it.** If you feel light-headed, tingly or short of breath, stop and breathe normally.
 - **Go easy on holds** if you're pregnant or have a heart or lung condition, and ask your doctor first. Never practise breath holds in water or while driving.
 
 ## See the effect on your own numbers
 
-On Apple Watch you can see your heart rate settle as you breathe. In PulseCanvas, the same six patterns run on iPhone and Apple Watch, guided by gentle taps on your wrist so you can close your eyes. On Apple Watch, you see your heart rate before and after.
+In PulseCanvas, the same six patterns run on iPhone and Apple Watch, guided by gentle taps on your wrist so you can close your eyes. On Apple Watch, you see your heart rate before and after.
 
 Want to try one now? Open the [breathing timer](/tools/breathing-timer/), pick a pattern and a length, and follow the shape.
 

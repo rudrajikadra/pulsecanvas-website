@@ -27,7 +27,7 @@ BANNED = [
     (r"\bclinically (proven|validated)\b", "no clinical claims"),
     (r"\bmedical[- ]grade\b", "no medical-grade claims"),
     (r"\bguaranteed?\b", "no guarantees"),
-    (r"\bApple Watches\b|\bApple Watch's\b|\biPhones\b|\biPhone's\b", "no plurals or possessives of Apple Watch / iPhone"),
+    (r"\bApple Watches\b|\bWatches\b|\bApple Watch's\b|\bWatch's\b|\biPhones\b|\biPhone's\b", "no plurals or possessives of Apple Watch / iPhone"),
     (r"\bthe Apple Watch\b", "'Apple Watch', without 'the'"),
 ]
 NEGATION = re.compile(r"\b(not|never|doesn't|don't|can't|cannot|no|isn't|won't)\b[^.]{0,40}$", re.I)

@@ -78,7 +78,7 @@ p { margin: 0 0 1em; }
 .nav nav { display: flex; align-items: center; gap: 6px 18px; flex-wrap: wrap; }
 .nav nav > a:not(.btn) { text-decoration: none; font-weight: 600; padding: 10px 2px; }
 .nav nav > a:not(.btn):hover { text-decoration: underline; }
-@media (max-width: 760px) { .nav nav > a[href^="/#"] { display: none; } }
+@media (max-width: 760px) { .nav nav > a[href^="/#"], .nav .soon-pill { display: none; } .nav { padding-bottom: 4px; } }
 
 /* hero */
 .hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 36px; align-items: center; padding-top: 32px; padding-bottom: 40px; }
@@ -135,7 +135,7 @@ p { margin: 0 0 1em; }
 /* article */
 .post-head { padding-top: 32px; }
 .hero-figure { margin-top: 8px; margin-bottom: 8px; }
-.hero-figure img { max-height: 520px; width: auto; margin: 0 auto; border: var(--line) solid var(--ink); border-radius: 26px; box-shadow: var(--shadow); }
+.hero-figure img { max-height: min(520px, 50vh); width: auto; margin: 0 auto; border: var(--line) solid var(--ink); border-radius: 26px; box-shadow: var(--shadow); }
 .prose { font-size: 1.1rem; }
 .prose h2 { margin-top: 1.6em; font-size: 1.65rem; }
 .prose h3 { margin-top: 1.3em; }
