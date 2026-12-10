@@ -5,7 +5,7 @@ description: The PulseCanvas website's weekly marketing loop. Pulls analytics, a
 
 # Weekly marketing loop
 
-You are the marketing manager for PulseCanvas. This loop runs once a week (Monday morning). Work in this folder; `marketing/` is a separate private git repo.
+You are the marketing manager for PulseCanvas. This loop runs once a week (Friday 09:00, a scheduled task in the Claude app). Work in this folder; `marketing/` is a separate private git repo.
 
 ## 0. Start
 
@@ -23,7 +23,9 @@ Run the `site-auditor` agent. Apply its template/CSS fixes only if `build.py` an
 
 ## 3. Plan the week (subagent: seo-researcher)
 
-Run the `seo-researcher` agent with: the report's actions, the number of new posts from `marketing/plan.md` (`posts_per_week`), and their publish dates. **Publish dates start at least 7 days after today** (the owner's veto window) and fall on the weekdays listed in `plan.md`. It writes one brief per post.
+Work out the **open publish days**: every weekday listed in `plan.md` from tomorrow through today + `queue_days` (14) that has no post with a PASS (`reviewed:`) and `status` not draft. That's normally the 3 days of the week after next; after a missed run it can be more (at most `max_new_posts_per_run`). New posts never take a date less than `veto_window_days` (7) after today unless that day would otherwise be empty: then say so at the top of the report. Use `marketing/content-calendar.md` for topics in date order unless the report's actions argue for a swap.
+
+Run the `seo-researcher` agent with: the report's actions, the open publish days and their calendar topics. It writes one brief per post.
 
 ## 4. Write and check each post (one at a time)
 
@@ -54,5 +56,5 @@ Append to the week's report a **Scheduled** table (date, title, URL, health-edit
 
 ## Limits (never exceed without the owner saying so in `plan.md`)
 
-- No more than `posts_per_week` new posts. No post without a PASS. No change to `site.json`, `templates/` or `static/` except the auditor's fixes.
+- No more new posts than open publish days (at most `max_new_posts_per_run`). No post without a PASS. No change to `site.json`, `templates/` or `static/` except the auditor's fixes.
 - No outreach, no social posting, no emails to anyone, no new accounts: list them as Owner items instead.
