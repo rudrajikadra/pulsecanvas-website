@@ -1,0 +1,29 @@
+<article class="post">
+  <header class="wrap narrow post-head">
+    <p class="kicker"><a href="/blog/">Blog</a> · <a href="/blog/topic/{{pillar_id}}/">{{pillar}}</a></p>
+    <h1>{{title}}</h1>
+    <p class="lead">{{desc}}</p>
+    <p class="meta">{{byline}} · <time datetime="{{iso}}">{{date}}</time> · {{minutes}} min read</p>
+  </header>
+  <figure class="wrap narrow hero-figure"><img src="{{hero}}" alt="{{hero_alt}}"></figure>
+  <div class="wrap narrow prose">
+{{content}}
+    <aside class="app-cta card">
+      <img src="/img/app-icon-180.png" alt="" width="64" height="64">
+      <div>
+        <p class="cta-title">See your own day, hour by hour</p>
+        <p>PulseCanvas turns what Apple Watch already records into a calm picture of strain and recovery, worked out on your iPhone. Screens shown on this site use sample data.</p>
+        {{cta}}
+      </div>
+    </aside>
+    <section class="sources">
+      <h2>Sources</h2>
+      <ul>{{sources}}</ul>
+      <p class="fine">Checked against these sources on {{reviewed}}. This article explains what Apple Watch records and what research says. It is not medical advice and can't tell you what your own numbers mean for your health. If something worries you, talk to a doctor.</p>
+    </section>
+  </div>
+  <section class="wrap pad related">
+    <h2>Keep reading</h2>
+    <div class="post-grid">{{related}}</div>
+  </section>
+</article>

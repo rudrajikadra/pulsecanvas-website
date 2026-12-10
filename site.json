@@ -1,0 +1,117 @@
+{
+  "name": "PulseCanvas",
+  "full_name": "PulseCanvas: Stress & Recovery",
+  "base_url": "https://pulsecanvas.app",
+  "description": "PulseCanvas turns what Apple Watch already records into a calm, hour-by-hour picture of strain and recovery: a day wall of 24 hour-dots, a cup that fills and drains, and your heartbeat drawn as a strip. No account, nothing to wear but your Watch.",
+  "home_description": "Stress and recovery, hour by hour, from what Apple Watch already records. A calm, hand-drawn picture of your day. No account; health data stays on your iPhone.",
+  "app_id": "6837212373",
+  "provider_token": "",
+  "web_campaign": "website",
+  "app_live": false,
+  "launch_date": "2027-01-19",
+  "testflight_url": "",
+  "waitlist": {
+    "provider": "kit",
+    "action": "",
+    "email_field": "email_address"
+  },
+  "owner": {
+    "maker_name": "",
+    "maker_bio": "",
+    "legal_name": "",
+    "country": "",
+    "support_email": "",
+    "press_email": "",
+    "privacy_effective_date": ""
+  },
+  "umami_website_id": "",
+  "indexnow_key": "da5bbe50f4b45de76f5772418a397679",
+  "social": [
+    {
+      "name": "Instagram",
+      "url": ""
+    },
+    {
+      "name": "TikTok",
+      "url": ""
+    },
+    {
+      "name": "X",
+      "url": ""
+    },
+    {
+      "name": "Threads",
+      "url": ""
+    },
+    {
+      "name": "YouTube",
+      "url": ""
+    }
+  ],
+  "features": [
+    "The day wall: 24 hour-dots, each filled and patterned by how that hour went (asleep, calm, steady, moving or strained)",
+    "The cup: Reserve from 0 to 100; calm hours and sleep fill it, strain drains it",
+    "The heartbeat strip: the gaps between heartbeats, drawn",
+    "Learns your usual over your first 14 nights and compares each hour with you",
+    "Hours: heart rate, steps, Reserve and HRV hour by hour, with a forecast for the hours ahead",
+    "Morning report: how you slept and how full your cup is when you wake",
+    "Signals: 24 numbers from HRV and resting heart rate to sleep, breathing rate and wrist temperature, each against your usual",
+    "Patterns and 7-day experiments: what moves your numbers",
+    "Journal: caffeine, alcohol, mood and your own tags in a tap",
+    "Breathe on iPhone and Apple Watch, led by gentle taps, in six patterns",
+    "Gentle nudges with no health values in notifications",
+    "Apple Watch app, widgets and complications, weekly report, export for your doctor",
+    "No account; everything is worked out on your device; no iCloud storage"
+  ],
+  "pillars": [
+    {
+      "id": "hrv",
+      "name": "HRV",
+      "colour": "lavender",
+      "title": "Heart rate variability (HRV), explained",
+      "intro": "What heart rate variability is, how Apple Watch measures it, why it moves from day to day, and how to read your own numbers against your usual instead of someone else's."
+    },
+    {
+      "id": "heart-rate",
+      "name": "Heart rate",
+      "colour": "blush",
+      "title": "Resting heart rate and heart rate, explained",
+      "intro": "Resting heart rate, wake-up heart rate and heart rate while you sit still: what Apple Watch records, what tends to move it, and how to read the trend."
+    },
+    {
+      "id": "stress",
+      "name": "Stress and strain",
+      "colour": "peach",
+      "title": "Stress and strain on Apple Watch",
+      "intro": "What a watch can and can't tell you about stress: strain, heart rate when you are not moving, HRV, and the everyday things that show up in your numbers."
+    },
+    {
+      "id": "recovery",
+      "name": "Recovery",
+      "colour": "mint",
+      "title": "Recovery, readiness and energy",
+      "intro": "How recovery and readiness scores are built from sleep, HRV and resting heart rate, what Apple Watch offers on each model, and how to use a score without letting it run your day."
+    },
+    {
+      "id": "sleep",
+      "name": "Sleep",
+      "colour": "sky",
+      "title": "Sleep with Apple Watch",
+      "intro": "Sleep stages, sleeping heart rate, wrist temperature and how a night shows up in the next day's numbers."
+    },
+    {
+      "id": "breathing",
+      "name": "Breathing",
+      "colour": "butter",
+      "title": "Breathing patterns for calm and focus",
+      "intro": "Box breathing, 4-7-8, cyclic sighing and resonance breathing: how each pattern works, what the research says, and when to use which."
+    },
+    {
+      "id": "apple-watch",
+      "name": "Apple Watch how-to",
+      "colour": "sky",
+      "title": "Apple Watch health how-tos",
+      "intro": "Practical guides to the health features of Apple Watch and the Health app: where to find each number and how to make it more reliable."
+    }
+  ]
+}

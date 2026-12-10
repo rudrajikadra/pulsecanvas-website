@@ -1,0 +1,8 @@
+<form class="waitlist" action="{{action}}" method="post" data-place="{{place}}">
+  <label class="vh" for="wl-{{place}}">Your email</label>
+  <div class="waitlist-row">
+    <input id="wl-{{place}}" type="email" name="{{field}}" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+    <button class="btn" type="submit" data-umami-event="Waitlist signup" data-umami-event-placement="{{place}}">Tell me on launch day</button>
+  </div>
+  <p class="fine">One email when PulseCanvas launches on {{launch}}, then a short note now and then. Unsubscribe in one tap. <a href="/privacy/#website">How we handle your email</a>.</p>
+</form>
