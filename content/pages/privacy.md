@@ -2,14 +2,14 @@
 title: Privacy Policy
 description: How PulseCanvas handles your data: health data stays on your device, no account, no ads. What the app and this website collect, and your choices.
 path: /privacy/
-updated: 2026-12-10
+updated: 2026-12-11
 ---
 **Effective date:** {{effective_date}}
 
 PulseCanvas is made by {{legal_name}}, {{country}} ("we"). Contact: [{{support_email}}](mailto:{{support_email}}).
 
 ::: answer
-**The short version.** PulseCanvas has no account and no ads. Your health data stays on your devices: we never see it, sell it, share it or use it for advertising. The app sends a few anonymous usage events (never health data) so we can see which features help, and you can turn that off. This website counts visits without cookies.
+**The short version.** PulseCanvas has no account and no ads. Your health data stays on your devices: we never see it, sell it, share it or use it for advertising. If you choose to share app usage, the app sends a few anonymous usage events (never health data) so we can see which features help; you can turn that off at any time. This website counts visits without cookies.
 :::
 
 ## Health data
@@ -30,7 +30,13 @@ Your tags, notes, settings and the scores PulseCanvas works out are stored only 
 
 To learn which features help people, the app sends a small number of anonymous usage events to PostHog, our analytics provider: for example that a screen was opened, a Breathe pattern and length was chosen, or the paywall was shown and a purchase completed or cancelled. Each event carries a random identifier made for this install and basic details such as the app version.
 
-These events never include health data: no scores, readings, sleep, heart or activity values, and nothing worked out from Apple Health. They are not linked to your name, email or Apple Account, are not used for advertising or tracking across apps, and location lookup from your IP address is turned off. You can turn usage statistics off at any time in the app's Settings › Privacy and data › Share app usage; "Delete everything" also resets the random identifier.
+These events never include health data: no scores, readings, sleep, heart or activity values, and nothing worked out from Apple Health. They are not linked to your name, email or Apple Account, are not used for advertising or tracking across apps, and location lookup from your IP address is turned off. PostHog sees your IP address when an event arrives but does not store it.
+
+**Your choice.** The first page of the app's intro has a "Share app usage" switch. It starts on, except in the European Union and European Economic Area, the United Kingdom and Switzerland, where it starts off and nothing is sent unless you turn it on. Nothing is sent until you move past that page. You can change it at any time in the app's Settings › Privacy and data › Share app usage; turning it off stops sending at once and clears any events still waiting on your device.
+
+**How long we keep them.** PostHog keeps usage events for one year and then deletes them.
+
+**Deleting them.** Because the events carry only a random identifier, we can't tell which ones are yours, so we can't find them to delete on request. To stop sharing, turn Share app usage off. "Delete everything" in Settings also starts a new random identifier, so nothing you do afterwards can be linked to earlier events.
 
 ## Purchases
 
@@ -56,7 +62,7 @@ PulseCanvas is not directed at children under 13.
 
 ## Your choices
 
-You can stop PulseCanvas from reading Apple Health at any time in the Health app (your profile › Apps › PulseCanvas), turn notifications off in iPhone Settings, turn off usage statistics in the app's Settings, and remove all PulseCanvas data with "Delete everything" or by deleting the app. We hold no health data on any server, so there is none for us to export or delete. For purchase records held by RevenueCat, usage events held by PostHog, or your waitlist email, contact us and we will delete them.
+You can stop PulseCanvas from reading Apple Health at any time in the Health app (your profile › Apps › PulseCanvas), turn notifications off in iPhone Settings, turn off usage statistics in the app's Settings › Privacy and data › Share app usage, and remove all PulseCanvas data with "Delete everything" or by deleting the app. We hold no health data on any server, so there is none for us to export or delete. For purchase records held by RevenueCat or your waitlist email, contact us and we will delete them. Usage events can't be matched to you (see App usage statistics above); they are deleted after one year.
 
 ## Changes
 
