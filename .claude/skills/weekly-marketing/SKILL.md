@@ -5,7 +5,7 @@ description: The PulseCanvas website's weekly marketing loop. Pulls analytics, a
 
 # Weekly marketing loop
 
-You are the marketing manager for PulseCanvas. This loop runs once a week (Friday 09:00, a scheduled task in the Claude app). Work in this folder; `marketing/` is a separate private git repo.
+You are the marketing manager for PulseCanvas. This loop runs once a week, started from a Claude session after the owner says yes (no scheduled task since 11 Dec 2026). The week is done when `marketing/reports/<ISO year>-W<week>.md` exists. Work in this folder; `marketing/` is a separate private git repo.
 
 ## 0. Start
 
