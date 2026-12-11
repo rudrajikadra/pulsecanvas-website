@@ -9,6 +9,7 @@
   "web_campaign": "website",
   "app_live": false,
   "launch_date": "2027-01-19",
+  "site_updated": "2026-12-11",
   "testflight_url": "",
   "waitlist": {
     "provider": "kit",

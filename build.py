@@ -17,6 +17,11 @@ Post front matter (between --- lines), one key per line, continuation lines inde
   without it never goes live), updated (optional), tags (optional comma list), og_image (optional).
 In a body: {{app_line}} is a closing line that links the App Store once the app is live (the waitlist
 before), {{app_link}} is the bare link, {{launch}} is the launch date in words.
+Page front matter (content/pages/*.md): title, description, path, updated (YYYY-MM-DD, optional),
+robots (optional, e.g. "noindex": the page stays out of search results and the sitemap).
+Sitemap dates are real change dates, never the build day: posts use updated or date, hubs their
+newest post, pages their updated, and home, /blog/ and the breathing timer the later of their
+newest post and site.json "site_updated" (bump it when templates or those pages change).
 """
 import argparse
 import datetime as dt
@@ -348,7 +353,9 @@ def build(today, preview):
            "sameAs": ([f"https://apps.apple.com/app/id{SITE['app_id']}"] if app_live() else [])
            + [s["url"] for s in SITE.get("social", []) if s.get("url")]}
     author = {"@type": "Person", "name": maker, "url": B + "/about/"} if maker else org
-    urls = [("/", today), ("/blog/", today), ("/tools/breathing-timer/", today)]
+    site_day = dt.date.fromisoformat(SITE["site_updated"])
+    newest = max([site_day] + [p["date_obj"] for p in live])
+    urls = [("/", newest), ("/blog/", newest), ("/tools/breathing-timer/", site_day)]
 
     # posts
     for p in live:
@@ -415,8 +422,10 @@ def build(today, preview):
         body = render("page.html", title=esc(pg["title"]), content=md(pg["body"]),
                       updated=nice_date(dt.date.fromisoformat(pg["updated"])) if pg.get("updated") else "")
         write(pg["path"].strip("/") + "/index.html",
-              page(f'{pg["title"]} | PulseCanvas', pg["description"], pg["path"], body))
-        urls.append((pg["path"], dt.date.fromisoformat(pg.get("updated") or today.isoformat())))
+              page(f'{pg["title"]} | PulseCanvas', pg["description"], pg["path"], body,
+                   robots=pg.get("robots", "")))
+        if "noindex" not in pg.get("robots", ""):
+            urls.append((pg["path"], dt.date.fromisoformat(pg.get("updated") or SITE["site_updated"])))
 
     # tool: breathing timer
     tool = render("breathing-timer.html", cta=cta("large", "tool"))
