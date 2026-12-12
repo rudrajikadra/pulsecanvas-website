@@ -118,6 +118,10 @@ def inline(t):
 
 def figure(alt, src, cap):
     cap_html = f"<figcaption>{inline(cap)}</figcaption>" if cap else ""
+    if src.endswith(".mp4"):     # a video: its poster is the .jpg with the same name
+        return (f'<figure class="shot"><video controls playsinline preload="none" '
+                f'poster="{src[:-4]}.jpg" aria-label="{esc(alt)}"><source src="{src}" type="video/mp4">'
+                f'</video>{cap_html}</figure>')
     return (f'<figure class="shot"><img src="{src}" alt="{esc(alt)}" loading="lazy" '
             f'decoding="async">{cap_html}</figure>')
 

@@ -151,7 +151,7 @@ p { margin: 0 0 1em; }
 .prose .shots { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin: 1.4em 0; }
 .prose .shots figure { width: min(240px, 46%); }
 .shot { margin: 1.4em 0; }
-.shot img { border: var(--line) solid var(--ink); border-radius: 22px; box-shadow: var(--shadow); margin: 0 auto; max-height: 560px; width: auto; }
+.shot img, .shot video { display: block; max-width: 100%; border: var(--line) solid var(--ink); border-radius: 22px; box-shadow: var(--shadow); margin: 0 auto; max-height: 560px; width: auto; }
 .shot figcaption { font-size: .9rem; color: var(--ink-2); text-align: center; margin-top: 10px; }
 .table-wrap { overflow-x: auto; margin: 1.4em 0; border: var(--line) solid var(--ink); border-radius: var(--r); }
 table { border-collapse: collapse; width: 100%; font-size: .98rem; }
