@@ -26,7 +26,7 @@ Pushing to `main` deploys. The workflow also runs daily at 12:00 UTC, so a post 
 
 ## Launch state (`site.json`)
 
-- `app_live: false` until the app is released (19 January 2027, D-118 in the app repo). Before: no App Store badge, no Smart App Banner; calls to action are the waitlist (once `waitlist.action` is set) or "Coming to the App Store on …". After release: set `app_live: true` and `provider_token` (App Store Connect › Analytics › campaign links) and every call to action becomes the App Store badge with `ct=website`.
+- `app_live: false` until the app is released (2 February 2027, D-147 in the app repo). Before: no App Store badge, no Smart App Banner; calls to action are the waitlist (once `waitlist.action` is set) or "Coming to the App Store on …". After release: set `app_live: true` and `provider_token` (App Store Connect › Analytics › campaign links) and every call to action becomes the App Store badge with `ct=website`.
 - `owner.*` values (legal name, country, support email, effective date) must be filled before a publishable build; until then `build.py` without `--preview` refuses.
 - `launch_date` drives every "Coming on …" line, including `{{launch}}` and `{{app_line}}` in posts.
 
