@@ -5,7 +5,7 @@ path: /press/featuring/
 updated: 2026-12-12
 robots: noindex
 ---
-PulseCanvas turns what Apple Watch already records into an hour-by-hour picture of strain and recovery. {{launch}} on the App Store. Everything on this page uses sample data.
+PulseCanvas turns what Apple Watch already records into an hour-by-hour picture of strain and recovery. It comes to the App Store on {{launch}}. Everything on this page uses sample data.
 
 ## Preview videos
 
