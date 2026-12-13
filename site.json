@@ -13,7 +13,7 @@
   "testflight_url": "",
   "waitlist": {
     "provider": "kit",
-    "action": "",
+    "action": "https://app.kit.com/forms/10326189/subscriptions",
     "email_field": "email_address"
   },
   "owner": {
@@ -23,7 +23,7 @@
     "country": "Australia",
     "support_email": "support@pulsecanvas.app",
     "press_email": "support@pulsecanvas.app",
-    "privacy_effective_date": "11 December 2026"
+    "privacy_effective_date": "13 December 2026"
   },
   "umami_website_id": "e343ab66-525e-42d9-a0be-d637b3c5401f",
   "indexnow_key": "da5bbe50f4b45de76f5772418a397679",

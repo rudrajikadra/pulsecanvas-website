@@ -1,8 +1,35 @@
-<form class="waitlist" action="{{action}}" method="post" data-place="{{place}}">
-  <label class="vh" for="wl-{{place}}">Your email</label>
-  <div class="waitlist-row">
-    <input id="wl-{{place}}" type="email" name="{{field}}" required autocomplete="email" inputmode="email" placeholder="you@example.com">
-    <button class="btn" type="submit" data-umami-event="Waitlist signup" data-umami-event-placement="{{place}}">Tell me on launch day</button>
+<div class="waitlist-offer offer card" data-place="{{place}}">
+  <div class="offer-stamp" aria-hidden="true">
+    <svg viewBox="0 0 240 240" width="240" height="240" focusable="false">
+      <path class="stamp-fill" d="M120 14c22 1 33 12 50 18s30 4 38 22-2 30 2 48 18 28 10 46-24 18-34 32-12 32-32 38-30-8-46-6-32 16-50 6-14-28-26-40-30-14-30-34 16-28 16-46-8-34 6-48 30-6 46-14 28-24 50-22z"/>
+      <path class="stamp-ring" d="M120 40c40 0 78 32 78 80s-34 80-80 80-78-36-78-82 36-78 80-78z"/>
+      <text class="stamp-kicker" x="120" y="86" text-anchor="middle">FOUNDING MEMBERS</text>
+      <text class="stamp-big" x="120" y="146" text-anchor="middle">50%</text>
+      <text class="stamp-small" x="120" y="178" text-anchor="middle">off Lifetime</text>
+    </svg>
   </div>
-  <p class="fine">One email when PulseCanvas launches on {{launch}}, then a short note now and then. Unsubscribe in one tap. <a href="/privacy/#website">How we handle your email</a>.</p>
-</form>
+  <div class="offer-body">
+    <p class="kicker">Founding member offer</p>
+    <h2 class="offer-title">50% off Lifetime for the first 100 founding members</h2>
+    <p class="offer-sub">Join the list before launch and get tips for getting the most out of PulseCanvas from your first day.</p>
+    <ul class="offer-perks">
+      <li><strong>Half price on Lifetime.</strong> One purchase, and Unlimited stays yours.</li>
+      <li><strong>Your code by email</strong> when PulseCanvas launches on {{launch}}.</li>
+      <li><strong>Tips before launch</strong> for your first 14 nights, while PulseCanvas learns your usual.</li>
+    </ul>
+    <p class="offer-date"><span class="soon-pill">Launches {{launch_short}}</span></p>
+    <button class="btn remind" type="button" aria-expanded="false" aria-controls="wl-form-{{place}}" hidden>Remind me and save my spot</button>
+    <form id="wl-form-{{place}}" class="waitlist" action="{{action}}" method="post">
+      <label class="vh" for="wl-{{place}}">Your email</label>
+      <div class="waitlist-row">
+        <input id="wl-{{place}}" type="email" name="{{field}}" required autocomplete="email" inputmode="email" placeholder="you@example.com">
+        <button class="btn" type="submit" data-umami-event="Waitlist signup" data-umami-event-placement="{{place}}">Notify me</button>
+      </div>
+      <p class="fine">By joining you agree to get emails from PulseCanvas about the launch, your founding member code, tips, offers and new features. Unsubscribe in one tap. <a href="/founding-offer/">Offer terms</a> · <a href="/privacy/#website">Privacy</a></p>
+      <p class="waitlist-msg" role="status" aria-live="polite"></p>
+    </form>
+    <div class="waitlist-done" hidden>
+      <p><strong>You're on the list.</strong> Check your inbox and tap the button in our email to confirm your spot. We'll email you when PulseCanvas launches on {{launch}}.</p>
+    </div>
+  </div>
+</div>

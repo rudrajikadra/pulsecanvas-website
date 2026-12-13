@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: How PulseCanvas handles your data: health data stays on your device, no account, no ads. What the app and this website collect, and your choices.
 path: /privacy/
-updated: 2026-12-11
+updated: 2026-12-13
 ---
 **Effective date:** {{effective_date}}
 
@@ -50,7 +50,7 @@ Nudges and reports are local notifications made on your device. They never inclu
 
 **Visits.** This site uses Umami Cloud to count visits. Umami doesn't use cookies, doesn't collect personal data and doesn't follow you across sites; it records the page, the referring site, and the browser, device type and country, in aggregate. Your browser's Do Not Track setting is honoured.
 
-**Launch emails.** If you join the waitlist, we keep your email address with our email provider, Kit, only to tell you when PulseCanvas launches and to send occasional news about it. Every email has a one-tap unsubscribe link, and you can ask us to delete your address at any time.
+**Waitlist emails.** If you join the waitlist, we keep your email address with our email provider, Kit, a company based in the United States. We use it to tell you when PulseCanvas launches, to send your founding member code if you're one of the first 100 to confirm (see the [offer terms](/founding-offer/)), and to send tips for getting the most out of PulseCanvas, offers and news about new features. Kit also records when you signed up and confirmed, which is how we count the first 100. We don't sell or share your address. Every email has a one-tap unsubscribe link, and you can ask us to delete your address at any time.
 
 **Hosting.** The site is hosted on GitHub Pages, which, like any web host, processes your IP address to deliver the pages.
 

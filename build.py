@@ -91,14 +91,19 @@ def cta(size="large", place=""):
                 f'alt="Download on the App Store" width="{w}" height="{h}"></a>')
     action = SITE["waitlist"].get("action", "").strip()
     if size == "small":
-        return ('<a class="btn small" href="/#waitlist">Get launch news</a>' if action else
+        return (f'<a class="soon-pill" href="/#waitlist">Coming {launch_words()}</a>' if action else
                 f'<span class="soon-pill">Coming {launch_words()}</span>')
     if not action:   # no email provider yet: say when, ask for nothing
         return (f'<p class="coming"><span class="soon-pill">Coming to the App Store on '
                 f'{launch_words()}</span></p>')
+    if place != "end-cta":   # one form, at the end of the home page; the header pill leads to it
+        return (f'<p class="coming"><span class="soon-pill">Coming to the App Store on '
+                f'{launch_words()}</span></p>')
+    d = dt.date.fromisoformat(SITE["launch_date"])
     return render("waitlist.html", action=esc(action),
                   field=esc(SITE["waitlist"].get("email_field", "email_address")),
-                  place=esc(place or "page"), launch=launch_words())
+                  place=esc(place or "page"), launch=launch_words(),
+                  launch_short=f"{d.day} {d.strftime('%B')}")
 
 
 # ---------------------------------------------------------------- markdown (the subset we write)
@@ -279,7 +284,15 @@ def head(title, desc, path, og_image="/img/og-default.jpg", kind="website", extr
     if robots:
         extra = f'<meta name="robots" content="{robots}">\n' + extra
     return render("head.html", title=esc(title), desc=esc(desc), url=B + path, og_image=B + og_image,
-                  og_type=kind, banner=banner, extra=extra, analytics=analytics_tags())
+                  og_type=kind, banner=banner, extra=extra + waitlist_script(), analytics=analytics_tags())
+
+
+def waitlist_script():
+    """The Remind me reveal and in-page signup, only while the waitlist is the call to action."""
+    if app_live() or not SITE["waitlist"].get("action", "").strip():
+        return ""
+    return '<script defer src="/js/waitlist.js"></script>\n'
+
 
 
 def page(title, desc, path, body, **kw):
