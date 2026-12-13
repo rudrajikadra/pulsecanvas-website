@@ -330,3 +330,34 @@ tr:last-child td { border-bottom: 0; }
   .feature-row.flip > :first-child { order: 0; }
   .phone-shot { width: min(300px, 78vw); margin: 0 auto; }
 }
+
+/* hour-dot legend, under every drawn day wall (matches the app's legend: fill and pattern, never colour alone) */
+.dot-legend { list-style: none; margin: 8px 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 12px;
+  font: 700 .8rem/1.3 var(--body); color: var(--ink-2); }
+.dot-legend li { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+.key { flex: none; width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.k-a { background: var(--lavender); }
+.k-c { background: var(--mint); }
+.k-s { background: radial-gradient(circle, #1F1B24 0 .8px, transparent 1.1px) 0 0 / 4px 4px, var(--sky); }
+.k-m { background: repeating-linear-gradient(0deg, #1F1B24 0 1px, transparent 1px 3.5px), var(--butter); }
+.k-x { background: repeating-linear-gradient(45deg, #1F1B24 0 1px, transparent 1px 3.5px), var(--peach); }
+.feature .dot-legend { justify-content: center; }
+/* the pane is always drawn on paper, so its legend keeps light-mode ink in dark mode too */
+.panel .dot-legend { color: #5E5868; font-size: .74rem; gap: 3px 8px; margin: 4px 0 0; }
+.panel .key { border-color: #1F1B24; width: 12px; height: 12px; }
+@media (max-width: 860px) { .panel .dot-legend { margin-bottom: 2px; } }
+.feature .dot-legend { font-size: .76rem; gap: 4px 9px; }
+@media (max-width: 600px) {
+  #how .feature { padding: 20px 16px; }
+  .feature .dot-legend { font-size: .74rem; gap: 4px 6px; }
+  .feature .key { width: 12px; height: 12px; }
+}
+.wallbox { display: contents; }
+.panel .dot-legend { grid-column: 1 / -1; grid-row: 2; }
+.panel { container: pane / inline-size; } .feature { container: wallcard / inline-size; }
+/* where one row can't fit, wrap as an even 3 + 2 grid rather than leaving one label alone */
+@container pane (max-width: 318px) { .dot-legend { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; column-gap: 14px; } }
+@container wallcard (max-width: 302px) { .dot-legend { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; column-gap: 14px; } }
+@media (min-width: 601px) { @container wallcard (max-width: 330px) { .dot-legend { display: grid; grid-template-columns: repeat(3, auto); justify-content: center; column-gap: 14px; } } }
+@media (max-width: 860px) { .panel .dot-legend { grid-row: auto; } }
+@media (min-width: 861px) { .panel .wall { align-self: end; } .panel .dot-legend { margin-top: 2px; } }
