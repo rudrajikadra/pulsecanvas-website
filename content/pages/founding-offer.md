@@ -1,21 +1,21 @@
 ---
 title: Founding member offer terms
-description: The terms of the PulseCanvas founding member offer, 50% off Lifetime for the first 100 people who join the waitlist and confirm their email.
+description: The terms of the PulseCanvas founding member offer, 50% off Lifetime for the first 100 people to sign up for the waitlist.
 path: /founding-offer/
 updated: 2026-12-13
 ---
 The founding member offer is run by {{legal_name}}, {{country}} ("we"), the maker of PulseCanvas. Contact: [{{support_email}}](mailto:{{support_email}}).
 
 ::: answer
-**The short version.** Join the waitlist and confirm your email. If you are one of the first 100 people to confirm, we'll email you an App Store offer code for 50% off PulseCanvas Unlimited Lifetime when the app launches. One code per person. The code works for a limited time, shown in the email. We may open the offer to more people.
+**The short version.** Join the waitlist with your email. If you are one of the first 100 people to sign up, we'll email you an App Store offer code for 50% off PulseCanvas Unlimited Lifetime when the app launches. One code per person. The code works for a limited time, shown in the email. We may extend the offer beyond the first 100.
 :::
 
 ## Who can get it
 
-- Join the PulseCanvas waitlist on pulsecanvas.app and confirm your email address by tapping the button in the confirmation email we send you.
-- The first 100 people to confirm are founding members. We count them in the order our email provider, Kit, records each confirmation.
+- Sign up for the PulseCanvas waitlist on pulsecanvas.app with your email address.
+- The first 100 people to sign up are founding members. We count them in the order our email provider, Kit, records each signup. Each email address counts once.
 - One spot per person. Several addresses from the same person count once, and we may leave out signups that look automated or made up.
-- Depending on how many people sign up, we may open the offer to more than the first 100. If we do, we'll say so on this page. It never takes a spot away from anyone in the first 100.
+- We may extend the offer beyond the first 100, for example to the first 500. Whether we do, and by how many, is up to PulseCanvas. If we do, we'll say so on this page, and everyone inside the new limit gets a code. It never takes a spot away from anyone in the first 100.
 
 ## What you get
 
