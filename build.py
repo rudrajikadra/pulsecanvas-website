@@ -5,6 +5,7 @@ GitHub Actions (the same approach as the BioMap site).
     python3 build.py                  # publishable build: reviewed posts dated <= today, no drafts
     python3 build.py --preview        # also drafts, unreviewed and future-dated posts (local only)
     python3 build.py --today 2026-12-14
+    python3 build.py --preview --app-live on    # see the after-launch site (App Store badges)
 
 Reads   site.json, templates/*.html, content/pages/*.md, content/posts/*.md, static/**
 Writes  dist/  (the deploy root: home, pages, /blog/, /blog/<slug>/, /blog/topic/<pillar>/,
@@ -29,6 +30,9 @@ import html
 import json
 import re
 import shutil
+import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -43,8 +47,49 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
+LIVE = None   # set once per build by resolve_app_live()
+
+
 def app_live():
-    return bool(SITE.get("app_live"))
+    return bool(LIVE)
+
+
+def resolve_app_live(today, override=None):
+    """site.json "app_live": true, false, or "auto". Auto (the default until launch) switches the
+    site to the App Store badge by itself once Apple lists the app: before launch_date it is off
+    with no network call; from launch_date it asks Apple's public lookup by the app's numeric ID
+    (never by name) and turns on only if the answer carries this app's ID and bundle ID. A clear
+    "not listed yet" leaves the site on Coming soon. If Apple can't be reached the build stops,
+    so the deployed site stays as it was instead of flipping back."""
+    global LIVE
+    mode = override if override is not None else SITE.get("app_live", "auto")
+    if mode in (True, False):
+        LIVE = mode
+        return LIVE
+    if mode != "auto":
+        raise SystemExit(f'site.json app_live must be true, false or "auto", not {mode!r}')
+    if today < dt.date.fromisoformat(SITE["launch_date"]):
+        LIVE = False
+        return LIVE
+    url = f"https://itunes.apple.com/lookup?id={SITE['app_id']}"
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=15) as r:
+                data = json.loads(r.read().decode())
+            break
+        except (urllib.error.URLError, TimeoutError, ValueError) as e:
+            last = e
+            time.sleep(5 * (attempt + 1))
+    else:
+        raise SystemExit(f"app_live auto: Apple's lookup didn't answer ({last}); nothing built, "
+                         "the deployed site is unchanged. Run the build again later.")
+    match = [x for x in data.get("results", [])
+             if str(x.get("trackId")) == str(SITE["app_id"]) and x.get("bundleId") == SITE["bundle_id"]]
+    LIVE = bool(match)
+    if not LIVE:
+        print(f"app_live auto: Apple doesn't list app {SITE['app_id']} yet; staying on Coming soon")
+    return LIVE
 
 
 def store_link():
@@ -346,7 +391,8 @@ def write(rel, text):
 
 
 # ---------------------------------------------------------------- build
-def build(today, preview):
+def build(today, preview, live_override=None):
+    resolve_app_live(today, live_override)
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / "static", DIST)
@@ -538,5 +584,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--today")
+    ap.add_argument("--app-live", choices=["on", "off"],
+                    help="local test: build as if the app were (not) live, ignoring site.json")
     a = ap.parse_args()
-    build(dt.date.fromisoformat(a.today) if a.today else dt.date.today(), a.preview)
+    build(dt.date.fromisoformat(a.today) if a.today else dt.date.today(), a.preview,
+          {"on": True, "off": False}.get(a.app_live))

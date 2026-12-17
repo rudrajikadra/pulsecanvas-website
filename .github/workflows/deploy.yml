@@ -1,9 +1,11 @@
 # Builds and deploys the site to GitHub Pages on every push to main, and every day at 12:00 UTC
 # so posts scheduled for a future date go live on their date with no laptop involved.
+# On 2 February (launch day; the app is released at 11:00 UTC) it also rebuilds at 11:05 and 11:35
+# UTC, so the site switches to the App Store badge minutes after the app appears (app_live "auto").
 name: build-and-deploy
 on:
   push: { branches: [main] }
-  schedule: [{ cron: "0 12 * * *" }]
+  schedule: [{ cron: "0 12 * * *" }, { cron: "5,35 11 2 2 *" }]
   workflow_dispatch: {}
 permissions: { contents: read, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: true }

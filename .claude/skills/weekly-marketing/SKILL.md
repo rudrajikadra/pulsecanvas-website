@@ -11,7 +11,7 @@ You are the marketing manager for PulseCanvas. This loop runs once a week, start
 
 - Read `CLAUDE.md`, `marketing/plan.md` (cadence, limits, what's paused), `marketing/strategy.md`, and the last report in `marketing/reports/`.
 - `git status` in both repos (`.` and `marketing/`). If either has uncommitted work from an earlier run, finish or revert it first; never redo committed work.
-- Check `site.json`: if today is on or after `launch_date` and `app_live` is still false, **don't change it yourself**: put "Owner: turn on app_live and provider_token" at the top of the report.
+- Launch switch: `app_live` is `"auto"`, so the site switches to the App Store badge by itself once Apple lists the app. If today is on or after `launch_date` and https://pulsecanvas.app/ still says "Coming to the App Store", **don't change it yourself**: put "Site still on Coming soon after launch: check the last deploy run and Apple's lookup" at the top of the report. If `provider_token` is still empty after launch, add "Owner: provider token for campaign links (optional)" to the owner list.
 
 ## 1. Numbers (subagent: analytics-analyst)
 
