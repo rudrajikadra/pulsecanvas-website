@@ -154,11 +154,21 @@ def bing(env):
 
 
 # ---------------------------------------------------------------- summary
+def status(src):
+    """'skipped: …', the top-level error, the failed calls nested one level down, or 'ok'."""
+    if src.get("skipped"):
+        return src["skipped"]
+    if src.get("error"):
+        return f"error {src['error']}"
+    failed = [f"{k} {v['error']}" for k, v in src.items() if isinstance(v, dict) and "error" in v]
+    return f"failed: {', '.join(failed)}" if failed else "ok"
+
+
 def summary(days, um, gs, bi):
     lines = [f"# Website numbers, last {days} days", ""]
     for name, src in (("Umami", um), ("Search Console", gs), ("Bing", bi)):
-        if "skipped" in src or "error" in src:
-            lines.append(f"- {name}: {src.get('skipped') or src.get('error')}")
+        if status(src) != "ok":
+            lines.append(f"- {name}: {status(src)}")
     if "stats" in um and isinstance(um["stats"], dict):
         lines += ["", "## Umami", "", "```", json.dumps(um["stats"], indent=1)[:800], "```"]
         for k in ("top_path", "top_referrer", "top_event"):
@@ -197,7 +207,7 @@ def main():
     (out / "summary.md").write_text(summary(a.days, um, gs, bi))
     print(f"wrote {out}")
     for name, data in (("umami", um), ("gsc", gs), ("bing", bi)):
-        print(f"  {name}: {data.get('skipped') or data.get('error') or 'ok'}")
+        print(f"  {name}: {status(data)}")
 
 
 if __name__ == "__main__":

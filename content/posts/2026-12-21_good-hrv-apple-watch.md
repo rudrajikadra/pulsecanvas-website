@@ -4,7 +4,7 @@ description: No single HRV number is good for everyone. What Apple Watch measure
 seo_title: Good HRV on Apple Watch: what's normal for you
 date: 2026-12-21
 status: scheduled
-reviewed: 2026-12-11
+reviewed: 2026-12-18
 pillar: hrv
 hero: /img/shots/04-signals.jpg
 hero_alt: PulseCanvas Signals on iPhone with sample data: HRV beat to beat (RMSSD) at 48 ms against a usual of 50 to 64, and HRV overall (SDNN) at 61 ms against a usual of 60 to 76
@@ -24,7 +24,7 @@ sources: Apple Developer documentation: heartRateVariabilitySDNN | https://devel
 ---
 
 ::: answer
-**In short:** there's no single good HRV number. Apple Watch reports heart rate variability as SDNN, in milliseconds, and in healthy adults it varies widely from person to person and tends to fall with age, so a reading that's typical for one person can be low or high for another. A good HRV for you is one that sits in your own usual range, and a few weeks of readings in the Health app will show you where that is.
+**In short:** there's no single good HRV number. In the Health app, Apple Watch reports heart rate variability as SDNN, in milliseconds, and in healthy adults it varies widely from person to person and tends to fall with age, so a reading that's typical for one person can be low or high for another. A good HRV for you is one that sits in your own usual range, and a few weeks of readings in the Health app will show you where that is.
 :::
 
 ## Is there a "good" HRV number?
@@ -42,11 +42,11 @@ Apple Watch records HRV as **SDNN**: the standard deviation of the time between 
 Apple explains how the readings happen:
 
 - **Only when you're still.** Apple Watch records the time between beats in the background, but only when you're still enough to get a measurement.
-- **Every few hours by default.** It tries about every four hours, or more often if you've turned on irregular rhythm notifications or AFib History. On Apple Watch Series 12 and Apple Watch Ultra 4, Apple says HRV is measured as often as every five minutes.
+- **Every few hours by default.** Apple's 2024 paper says it tries about every four hours by default, or more often if you've turned on irregular rhythm notifications or AFib History. On Apple Watch Series 12 and Apple Watch Ultra 4, Apple says HRV is measured as often as every five minutes.
 - **During Breathe.** Every Breathe session in the Mindfulness app records a reading too.
 - **Recovery HRV on newer models.** On Series 12 and Ultra 4, watchOS 27 adds Recovery HRV to the Heart Rate app, which Apple ties to short-term stress and recovery, and Vitals checks it against your personal baseline. Apple's support pages don't say how it's calculated, so don't compare it number for number with the HRV readings in the Health app.
 
-**How accurate is it?** A small 2018 study of 20 young, healthy volunteers found that the beat-to-beat timings from Apple Watch agreed closely with a chest strap, both at rest and during a mild mental stress test, although the Watch missed about one interval in ten. That's encouraging, but it's one small study. Cleveland Clinic notes that an ECG is more accurate than a smartwatch, and a Watch reading isn't a clinical test.
+**How accurate is it?** A small 2018 study of 20 young, healthy volunteers found that the beat-to-beat timings from Apple Watch agreed closely with a chest strap, both at rest and during a mild mental stress test, although the Watch missed about one interval in ten. The study used an older Apple Watch running watchOS 4.2, with readings taken through the Breathe app while the volunteers sat still, so it didn't test current models or background readings. That's encouraging, but it's one small study. Cleveland Clinic notes that an ECG is more accurate than a smartwatch, and a Watch reading isn't a clinical test.
 
 ## What is a normal HRV by age?
 
@@ -66,9 +66,9 @@ Three things stand out:
 
 - **HRV falls with age.** Average SDNN drops from about 50 ms in the youngest group to under 30 ms in the oldest.
 - **The spread is wide.** The ± figures for SDNN run from 12 to 21 ms, and the biggest are as large as the whole fall from the youngest group to the oldest. Healthy people of the same age can sit far apart.
-- **Women and men were alike.** In every age group, the differences between women and men weren't statistically significant.
+- **On these two measures, women and men were alike.** In every age group, the differences between women and men weren't statistically significant.
 
-Other research points the same way. A review that pooled short-term studies of more than 21,000 healthy adults put average SDNN at 50 ms, but the averages of individual studies ranged from 32 to 93 ms.
+Other research points the same way. A review of 44 short-term studies with more than 21,000 healthy adults put average SDNN at 50 ms across the 27 studies that reported it, but the averages of those studies ranged from 32 to 93 ms.
 
 Read the table as a picture of how much people differ, not as a score to beat. It's one study of one population, measured lying down with an ECG, which isn't how Apple Watch measures.
 
@@ -108,6 +108,6 @@ Apple says its Vitals readings aren't intended for medical use, and Cleveland Cl
 
 ## Seeing your HRV against your usual
 
-Scrolling the Health app works, but it's slow. PulseCanvas does the comparison for you. It reads up to 60 days of your history when you connect it and learns your usual over your first 14 nights. Its Signals screen then shows HRV, resting heart rate and other numbers, each against your own usual range rather than a chart of other people, and the Hours view shows HRV in any hour when your Watch took a reading.
+Scrolling the Health app works, but it's slow. PulseCanvas does the comparison for you. It reads up to 60 days of your history when you connect it and learns your usual over your first 14 nights. Its Signals screen then shows HRV, resting heart rate and other numbers, each against your own usual range rather than a chart of other people, and the Hours view shows HRV in any hour when your Watch took a reading. All 24 numbers and every hour in detail are part of Unlimited.
 
 {{app_line}}

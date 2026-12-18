@@ -4,7 +4,7 @@ description: What a drink does to your overnight heart rate, HRV and sleep, what
 seo_title: Alcohol, HRV and resting heart rate on Apple Watch
 date: 2026-12-23
 status: scheduled
-reviewed: 2026-12-11
+reviewed: 2026-12-18
 pillar: heart-rate
 hero: /img/shots/06-patterns.jpg
 hero_alt: PulseCanvas Patterns on iPhone with sample data: a week of hour tiles, the cup at wake-up for each morning, and "What moves your numbers", the change in next-morning HRV on days with each habit, beside Apple Watch showing Breathe
@@ -35,7 +35,7 @@ sources: Strüven et al. (2025), The impact of alcohol on sleep physiology: noct
 ---
 
 ::: answer
-**In short:** in studies, an evening drink tends to raise your heart rate while you sleep and lower your heart rate variability (HRV), and more drinks move both further. Apple lists alcohol among the things that can move your overnight vitals, so the place to look the next morning is overnight heart rate in the Vitals app, then resting heart rate and HRV in the Health app. In the one study here that followed people afterwards, overnight heart rate was back near its usual level in the alcohol-free nights that followed.
+**In short:** in studies, an evening drink tends to raise your heart rate while you sleep, lower your heart rate variability (HRV) and cut into dream (REM) sleep, and more drinks move all three further. Apple lists alcohol among the things that can move your overnight vitals, so the place to look the next morning is overnight heart rate in the Vitals app, then resting heart rate and HRV in the Health app. In the one study here that followed people afterwards, overnight heart rate was back near its usual level in the alcohol-free nights that followed.
 :::
 
 December brings more evenings out, and if you wear your Watch to bed you may notice that some mornings look a little different. This isn't a post about whether to drink. It's about what a drink does to the numbers your Watch records, how big the change tends to be, and where to look.
@@ -56,7 +56,7 @@ These are averages across many people. Your own change may be bigger or smaller.
 
 Yes, in the short term. A 2019 review of 33 studies on alcohol and HRV found that drinking lowered resting HRV in healthy people.
 
-A controlled test comes from a sleep lab. Twenty-six healthy adults aged 30 to 60 each spent three nights there: one with a placebo drink, one with a lower dose (one standard drink for women, two for men) and one with a higher dose (three for women, four for men). Alcohol raised heart rate and lowered HRV, most clearly after the higher dose. After the lower dose, heart rate was back at its placebo level by the morning hours; after the higher dose, it stayed raised all night.
+A controlled test comes from a sleep lab. Twenty-six healthy adults aged 30 to 60 were each booked for three test nights there, after a first night to get used to the lab and rule out sleep disorders: one with a placebo drink, one with a lower dose (one standard drink for women, two for men) and one with a higher dose (three for women, four for men). Nineteen of the 26 completed all three. Alcohol raised heart rate and lowered HRV, most clearly after the higher dose. After the lower dose, heart rate was back at its placebo level by the morning hours; after the higher dose, it stayed raised all night.
 
 **What about one drink?** The changes are smaller. In a small lab study of 12 adults, measured while awake, one drink didn't change heart rate or HRV from where people started, although some HRV markers were lower than after a glass of water. Two drinks raised heart rate by about 5.5 bpm and lowered total HRV by 28 to 33%. In the Finnish study, the smallest amounts (about one drink on average) moved heart rate in the first three hours of sleep by 1.4 bpm and one HRV measure by 2 ms.
 
@@ -79,7 +79,7 @@ Most of the research looks only at the night of drinking itself, including the l
 
 ## Why it shows up in your sleep
 
-Alcohol changes how you sleep as well as your heart rate. A 2013 review of the sleep research found that people fell asleep faster and slept more solidly in the first half of the night, then more restlessly in the second half. A 2025 analysis that pooled 27 controlled studies was more cautious: people fell asleep faster only after a lot of alcohol, about five standard drinks, while dream (REM) sleep started later and was shorter even after smaller amounts, up to about two drinks.
+Alcohol changes how you sleep as well as your heart rate. A 2013 review of the sleep research found that people fell asleep faster and slept more solidly in the first half of the night, then more restlessly in the second half. A 2025 analysis that pooled 27 controlled studies was more cautious: people fell asleep faster only after a lot of alcohol. The paper puts that at about five drinks, but it counts a drink as 10 g, so for an adult of 62 kg (the weight it assumes) it's nearer four US standard drinks. Dream (REM) sleep started later and was shorter even after smaller amounts, up to about two US standard drinks.
 
 Your Watch may not show all of that. In the smartwatch study, the watch recorded no change in sleep stages or in how often people woke, yet the same people said they woke more often and felt less rested. The authors note that consumer watches are less accurate at sleep stages than a sleep lab, so changes there can be missed. Heart rate, meanwhile, was measurably higher.
 
@@ -92,7 +92,7 @@ Apple lists alcohol intake, along with medications, elevation and illness, as th
 | Number | Where to find it | Good to know |
 |---|---|---|
 | Overnight heart rate | Vitals app on your Watch, or the Health app › Browse › Vitals | Wear your Watch to sleep for 7 days to set your typical range. If two or more of your overnight metrics fall outside their typical range, you get a notification the next morning. Vitals needs Sleep set up, with Track Sleep with Apple Watch and Sleep Focus on. |
-| Heart rate while asleep | Health app › Browse › Sleep, under Comparisons | Shows your heart rate next to your time asleep. |
+| Heart rate while asleep | Health app › Browse › Sleep › Show More Sleep Data › Comparisons | Shows your heart rate next to your time asleep. |
 | Resting heart rate | Heart Rate app on your Watch (Resting Rate), or the Health app › Browse › Heart | Look at the week view to see one day against the days around it. |
 | HRV | Health app › Browse › Heart › Heart Rate Variability; on Apple Watch Series 12 and Apple Watch Ultra 4, also in the Heart Rate app and overnight in Vitals | Taken only when you're still. Series 12 and Ultra 4 measure it as often as every five minutes, 24 times more often than earlier models, so on other models a night may hold only a few readings. |
 | Sleep score | Sleep app on your Watch | Built from duration (50 points), bedtime consistency (30) and interruptions (20), so a later bedtime or more waking can lower it. |
@@ -123,7 +123,7 @@ For example, say your overnight heart rate usually sits between 54 and 58 bpm. I
 
 A watch can show you a pattern, but it can't tell you what a number means for your health. If a number worries you, or stays high for days, talk to a doctor.
 
-Heavy drinking can sometimes set off a short-lived irregular heart rhythm. Cleveland Clinic calls it holiday heart syndrome, a name that comes from researchers seeing more of these cases in December and January. It names five or more drinks as the main cause, though the number can vary from person to person, and notes it can happen even if you're young and don't have a heart condition. The symptoms it lists are heart palpitations, tiredness, weakness, shortness of breath and chest pain. If you have heart palpitations with chest pain and shortness of breath, Cleveland Clinic advises going to the emergency room, and calling emergency services rather than driving yourself. An American Heart Association article adds that it can make you feel faint or dizzy, and that anyone who thinks they've had symptoms should check with a medical professional.
+Heavy drinking can sometimes set off a short-lived irregular heart rhythm. Cleveland Clinic calls it holiday heart syndrome, a name that comes from researchers seeing more of these cases in December and January. It names five or more drinks as the main cause, though the number can vary from person to person, and notes it can happen even if you're young and don't have a heart condition. The symptoms it lists are heart palpitations, tiredness, weakness, shortness of breath and chest pain. If you have heart palpitations with chest pain and shortness of breath, Cleveland Clinic advises going to the emergency room, and calling emergency services rather than driving yourself. An American Heart Association article adds that it's not clear exactly how much alcohol it takes, that the irregular rhythm can make you feel faint or dizzy, and that anyone who thinks they've had symptoms should check with a medical professional.
 
 If you'd like guidance on drinking itself, go to an official source. The NHS [alcohol units page](https://www.nhs.uk/live-well/alcohol-advice/calculating-alcohol-units/) explains units and its advice not to drink more than 14 units a week on a regular basis, and the US National Institute on Alcohol Abuse and Alcoholism runs [Rethinking Drinking](https://www.rethinkingdrinking.niaaa.nih.gov/).
 
