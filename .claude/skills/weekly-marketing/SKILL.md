@@ -27,7 +27,7 @@ Run the `site-auditor` agent. Apply its template/CSS fixes only if `build.py` an
 
 ## 3. Plan the week (subagent: seo-researcher)
 
-Work out the **open publish days**: every weekday listed in `plan.md` from tomorrow through today + `queue_days` (14) that has no post with a PASS (`reviewed:`) and `status` not draft. That's normally the 3 days of the week after next; after a missed run it can be more (at most `max_new_posts_per_run`). New posts never take a date less than `veto_window_days` (7) after today unless that day would otherwise be empty: then say so at the top of the report. Use `marketing/content-calendar.md` for topics in date order unless the report's actions argue for a swap.
+Work out the **open publish days**: every day listed in `publish_weekdays` in `plan.md` from tomorrow through today + `queue_days` (14) that has no post with a PASS (`reviewed:`) and `status` not draft. That's normally the publish days of the week after next (`posts_per_week`); after a missed run it can be more (at most `max_new_posts_per_run`). New posts never take a date less than `veto_window_days` (7) after today unless that day would otherwise be empty: then say so at the top of the report. Use `marketing/content-calendar.md` for topics in date order unless the report's actions argue for a swap.
 
 Run the `seo-researcher` agent with: the report's actions, the open publish days and their calendar topics. It writes one brief per post.
 
