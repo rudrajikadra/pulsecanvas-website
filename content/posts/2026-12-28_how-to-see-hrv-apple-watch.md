@@ -4,7 +4,7 @@ description: Where HRV shows up on Apple Watch and iPhone for your model, how of
 seo_title: How to see HRV on Apple Watch, on every model
 date: 2026-12-28
 status: scheduled
-reviewed: 2026-12-18
+reviewed: 2026-12-19
 pillar: apple-watch
 hero: /img/shots/02-hours.jpg
 hero_alt: PulseCanvas Hours on iPhone with sample data: the 2 pm to 3 pm card shows heart rate 84 bpm and an HRV reading of 26 ms, beside Apple Watch showing the afternoon's hour-dots
@@ -29,7 +29,7 @@ sources: Apple Support: Monitor your heart rate with Apple Watch | https://suppo
 
 ## Can you see HRV on Apple Watch?
 
-Yes, but where you see it depends on your model. Every Apple Watch takes HRV readings in the background and saves them to the Health app on iPhone. Apple Watch Series 12 and Apple Watch Ultra 4 also show HRV on the Watch: in the Heart Rate app, where Apple calls it Recovery HRV, and in the Vitals app. On other models, your Watch takes the readings but has no screen for them, which is why so many people look for HRV on their Watch and find nothing.
+Yes, but where you see it depends on your model. Every Apple Watch takes HRV readings in the background and saves them to the Health app on iPhone. Apple Watch Series 12 and Apple Watch Ultra 4 also show HRV on the Watch: in the Heart Rate app, under Heart Rate Variability (Apple calls this recovery HRV), and in the Vitals app. On other models, your Watch takes the readings but has no screen for them, which is why so many people look for HRV on their Watch and find nothing.
 
 In the Health app, HRV is recorded as SDNN: the standard deviation of the time between normal heartbeats, in milliseconds. What your number means is covered in [what a good HRV on Apple Watch is](/blog/good-hrv-apple-watch/); this page is about finding the readings and getting more of them.
 
@@ -39,7 +39,7 @@ watchOS 27 runs on Apple Watch Series 9 or later, Apple Watch SE 3 and Apple Wat
 
 | Your Watch | On the Watch | In the Health app | In Vitals | How often HRV is measured |
 |---|---|---|---|---|
-| Series 12, Ultra 4 (watchOS 27) | Heart Rate app › Recovery HRV | Browse › Heart › Heart Rate Variability | Overnight (in place of sleep duration) and in the daytime view | As often as every five minutes, while you're still |
+| Series 12, Ultra 4 (watchOS 27) | Heart Rate app › Heart Rate Variability | Browse › Heart › Heart Rate Variability | Overnight (in place of sleep duration) and in the daytime view | As often as every five minutes, while you're still |
 | Series 9, 10 and 11, SE 3, Ultra 2 and 3 (watchOS 27) | No HRV screen | Browse › Heart › Heart Rate Variability | No HRV in Vitals | About every four hours by default, while you're still |
 | Series 6 to 8, SE (2nd generation), Ultra (first generation) (watchOS 26) | No HRV screen | Browse › Heart › Heart Rate Variability | No HRV in Vitals | About every four hours by default, while you're still |
 
@@ -62,7 +62,7 @@ Health app layouts vary: Apple's own guide allows for Summary being missing, and
 **In the Heart Rate app:**
 
 1. Open the Heart Rate app on your Watch.
-2. Turn the Digital Crown to Recovery HRV.
+2. Turn the Digital Crown to Heart Rate Variability.
 3. Tap the Info button for Apple's explanation.
 
 **In the Vitals app:**
